@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KINETIC ENGINE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="nav-logo">
+        KINETIC<span>ENGINE</span>
+    </div>
+
+    <div class="nav-links">
+
+        <a href="#home">SYSTEM</a>
+
+        <a href="#workouts">WORKOUTS</a>
+
+        <a href="#progress">PROGRESS</a>
+
+        <a href="#membership">MEMBERSHIP</a>
+
+        <a href="#contact" class="contact-nav">
+    CONTACT COACH
+</a>
+    </div>
+
+    <button class="login-btn">
+        LOGIN
+    </button>
+
+</nav>
+    <!-- HERO -->
+    <section class="hero">
+
+        <!-- BACKGROUND VIDEO -->
+        <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline>
+
+            <source src="assets/videos/hero.mp4" type="video/mp4">
+
+        </video>
+
+
+        <!-- DARK OVERLAY -->
+        <div class="hero-overlay"></div>
+
+
+        <!-- CONTENT -->
+        <div class="hero-content">
+
+            <div class="logo">
+                KINETIC<span>ENGINE</span>
+            </div>
+
+            <p class="label">
+                PERFORMANCE SYSTEM / 01
+            </p>
+
+            <h1>
+                       COACH<br>
+                <span> ABD ELRAHMAN.</span>
+            </h1>
+
+            <p class="description">
+                Train with precision.
+                Track performance.
+                Move with purpose.
+            </p>
+
+            <button class="enter-btn">
+                ENTER SYSTEM
+            </button>
+
+        </div>
+
+    </section>
+    <!-- =========================================
+     INTERACTIVE MUSCLE MAP
+========================================= -->
+
+<section class="muscle-map" id="muscles">
+
+    <div class="muscle-map-header">
+
+        <span class="section-number">
+            02 / BODY SYSTEM
+        </span>
+
+        <h2>
+            KNOW
+            <span>YOUR BODY.</span>
+        </h2>
+
+        <p>
+            Select a muscle group to explore its
+            training system and recommended exercises.
+        </p>
+
+    </div>
+
+
+    <div class="muscle-interface">
+
+        <!-- BODY MODEL -->
+
+        <div class="body-model">
+
+            <div class="body-grid"></div>
+
+            <div class="body-silhouette">
+    <div class="body-head"></div>
+    <div class="body-neck"></div>
+    <div class="body-torso"></div>
+    <div class="body-arm left"></div>
+    <div class="body-arm right"></div>
+    <div class="body-leg left"></div>
+    <div class="body-leg right"></div>
+</div>
+            
+            <!-- MUSCLE POINTS -->
+
+            <button class="muscle-point chest-point"
+                    data-muscle="chest"
+                    aria-label="Chest">
+                <span></span>
+            </button>
+
+            <button class="muscle-point shoulder-point"
+                    data-muscle="shoulders"
+                    aria-label="Shoulders">
+                <span></span>
+            </button>
+
+            <button class="muscle-point arms-point"
+                    data-muscle="arms"
+                    aria-label="Arms">
+                <span></span>
+            </button>
+
+            <button class="muscle-point legs-point"
+                    data-muscle="legs"
+                    aria-label="Legs">
+                <span></span>
+            </button>
+
+        </div>
+
+
+        <!-- MUSCLE INFORMATION -->
+
+        <div class="muscle-info">
+
+            <span class="info-label">
+                SELECT MUSCLE
+            </span>
+
+            <h3 id="muscleTitle">
+                CHEST
+            </h3>
+
+            <p id="muscleDescription">
+                Select a muscle group to display
+                its training information.
+            </p>
+
+
+            <div class="muscle-stats">
+
+                <div>
+                    <span>EXERCISES</span>
+                    <strong id="exerciseCount">08</strong>
+                </div>
+
+                <div>
+                    <span>LEVEL</span>
+                    <strong id="muscleLevel">PRO</strong>
+                </div>
+
+                <div>
+                    <span>FOCUS</span>
+                    <strong id="muscleFocus">POWER</strong>
+                </div>
+
+            </div>
+
+
+            <button class="explore-muscle">
+                EXPLORE TRAINING
+                <span>↗</span>
+            </button>
+
+        </div>
+
+    </div>
+
+<!-- =========================================
+     ANATOMY DETAIL PANEL
+========================================= -->
+
+<div class="anatomy-panel" id="anatomyPanel">
+
+    <button class="anatomy-close" id="anatomyClose">×</button>
+
+    <div class="anatomy-visual">
+
+        <span class="anatomy-line line-1"></span>
+        <span class="anatomy-line line-2"></span>
+        <span class="anatomy-line line-3"></span>
+
+        <div class="anatomy-body">
+            <div class="anatomy-muscle"></div>
+        </div>
+
+        <span class="anatomy-tag tag-1">PRIMARY</span>
+        <span class="anatomy-tag tag-2">SUPPORT</span>
+
+    </div>
+
+
+    <div class="anatomy-content">
+
+        <span class="info-label">
+            ANATOMY / 01
+        </span>
+
+        <h2 id="anatomyTitle">
+            CHEST
+        </h2>
+
+        <div class="anatomy-subtitle" id="anatomyParts">
+            PECTORALIS MAJOR
+        </div>
+
+        <p id="anatomyText">
+            The chest muscles are responsible for
+            powerful pushing and horizontal arm movement.
+        </p>
+
+
+        <div class="anatomy-details">
+
+            <div>
+                <span>PRIMARY FUNCTION</span>
+                <strong id="anatomyFunction">
+                    PRESSING
+                </strong>
+            </div>
+
+            <div>
+                <span>MAIN MUSCLE</span>
+                <strong id="anatomyMain">
+                    PECTORALIS
+                </strong>
+            </div>
+
+            <div>
+                <span>TRAINING FOCUS</span>
+                <strong id="anatomyTraining">
+                    POWER
+                </strong>
+            </div>
+
+        </div>
+
+
+        <div class="anatomy-exercises">
+
+            <span>RECOMMENDED EXERCISES</span>
+
+            <div id="exerciseList">
+                <b>Bench Press</b>
+                <b>Incline Press</b>
+                <b>Chest Fly</b>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+<!-- =========================================
+     MUSCLE SYSTEM
+========================================= -->
+
+<section class="muscle-system" id="workouts">
+
+    <div class="section-header">
+
+        <span class="section-number">02 / SYSTEM</span>
+
+        <h2>
+            BUILD YOUR
+            <span>ENGINE.</span>
+        </h2>
+
+        <p>
+            Select a muscle group and explore the
+            movement system built around it.
+        </p>
+
+    </div>
+
+
+    <div class="muscle-panel">
+
+        <div class="muscle-info">
+
+            <span class="micro-label">TARGET AREA</span>
+
+            <h3>CHEST</h3>
+
+            <p>
+                Controlled movement.
+                Maximum output.
+                Precision training.
+            </p>
+
+            <button class="explore-btn">
+                EXPLORE WORKOUT
+            </button>
+
+        </div>
+
+
+        <div class="muscle-visual">
+
+            <div class="scan-circle"></div>
+
+            <div class="body-placeholder">
+
+                <span class="muscle-point chest-point"></span>
+
+                <span class="muscle-point shoulder-point"></span>
+
+                <span class="muscle-point arm-point"></span>
+
+            </div>
+
+        </div>
+
+
+        <div class="muscle-stats">
+
+            <div class="stat">
+                <span>01</span>
+                <strong>POWER</strong>
+            </div>
+
+            <div class="stat">
+                <span>02</span>
+                <strong>CONTROL</strong>
+            </div>
+
+            <div class="stat">
+                <span>03</span>
+                <strong>PROGRESS</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================
+     PROGRESS SYSTEM
+========================================= -->
+
+<section class="progress-system" id="progress">
+
+    <div class="progress-header">
+
+        <span class="section-number">03 / PROGRESS</span>
+
+        <h2>
+            TRACK THE
+            <span>ENGINE.</span>
+        </h2>
+
+        <p>
+            Move through your training timeline
+            and monitor performance over time.
+        </p>
+
+    </div>
+
+
+    <div class="progress-dashboard">
+
+        <div class="progress-top">
+
+            <div>
+                <span class="micro-label">CURRENT PHASE</span>
+
+                <h3 id="phaseTitle">WEEK 01</h3>
+            </div>
+
+            <div class="phase-status">
+                ACTIVE / TRAINING
+            </div>
+
+        </div>
+
+
+        <div class="timeline">
+
+            <div class="timeline-line"></div>
+
+            <button class="timeline-point active" data-week="0">
+                01
+            </button>
+
+            <button class="timeline-point" data-week="1">
+                04
+            </button>
+
+            <button class="timeline-point" data-week="2">
+                08
+            </button>
+
+            <button class="timeline-point" data-week="3">
+                12
+            </button>
+
+        </div>
+
+
+        <div class="progress-metrics">
+
+            <div class="metric-card">
+
+                <span>STRENGTH</span>
+
+                <strong id="strengthValue">
+                    20%
+                </strong>
+
+                <div class="metric-bar">
+                    <div id="strengthBar"></div>
+                </div>
+
+            </div>
+
+
+            <div class="metric-card">
+
+                <span>SESSIONS</span>
+
+                <strong id="sessionValue">
+                    3
+                </strong>
+
+                <div class="metric-bar">
+                    <div id="sessionBar"></div>
+                </div>
+
+            </div>
+
+
+            <div class="metric-card">
+
+                <span>ENDURANCE</span>
+
+                <strong id="enduranceValue">
+                    25%
+                </strong>
+
+                <div class="metric-bar">
+                    <div id="enduranceBar"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     MEMBERSHIP
+========================================= -->
+<!-- =========================================
+     PREMIUM VIDEO LIBRARY
+========================================= -->
+
+<section class="video-library" id="videos">
+
+    <div class="video-library-header">
+
+        <span class="section-number">05 / PREMIUM CONTENT</span>
+
+        <h2>
+            TRAINING
+            <span>LIBRARY.</span>
+        </h2>
+
+        <p>
+            Access cinematic training sessions
+            built for the Kinetic Engine system.
+        </p>
+
+    </div>
+
+
+    <div class="video-grid">
+
+        <!-- VIDEO 01 -->
+
+        <article class="video-card locked">
+
+            <div class="video-preview">
+
+                <div class="video-placeholder">
+                    <span>01</span>
+                </div>
+
+                <div class="lock-overlay">
+
+                    <div class="lock-icon">
+                        🔒
+                    </div>
+
+                    <strong>PREMIUM ACCESS</strong>
+
+                    <small>
+                        MEMBERS ONLY
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="video-info">
+
+                <span>CHEST / 01</span>
+
+                <h3>CHEST POWER</h3>
+
+                <p>
+                    Controlled strength session.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 02 -->
+
+        <article class="video-card locked">
+
+            <div class="video-preview">
+
+                <div class="video-placeholder">
+                    <span>02</span>
+                </div>
+
+                <div class="lock-overlay">
+
+                    <div class="lock-icon">
+                        🔒
+                    </div>
+
+                    <strong>PREMIUM ACCESS</strong>
+
+                    <small>
+                        MEMBERS ONLY
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="video-info">
+
+                <span>SHOULDERS / 01</span>
+
+                <h3>SHOULDER CONTROL</h3>
+
+                <p>
+                    Stability and controlled movement.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 03 -->
+
+        <article class="video-card locked">
+
+            <div class="video-preview">
+
+                <div class="video-placeholder">
+                    <span>03</span>
+                </div>
+
+                <div class="lock-overlay">
+
+                    <div class="lock-icon">
+                        🔒
+                    </div>
+
+                    <strong>PREMIUM ACCESS</strong>
+
+                    <small>
+                        MEMBERS ONLY
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="video-info">
+
+                <span>ARMS / 01</span>
+
+                <h3>ARM OUTPUT</h3>
+
+                <p>
+                    Focused power and endurance.
+                </p>
+
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 04 -->
+
+        <article class="video-card locked">
+
+            <div class="video-preview">
+
+                <div class="video-placeholder">
+                    <span>04</span>
+                </div>
+
+                <div class="lock-overlay">
+
+                    <div class="lock-icon">
+                        🔒
+                    </div>
+
+                    <strong>PREMIUM ACCESS</strong>
+
+                    <small>
+                        MEMBERS ONLY
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="video-info">
+
+                <span>FULL BODY / 01</span>
+
+                <h3>ENGINE SESSION</h3>
+
+                <p>
+                    Complete Kinetic training session.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<section class="membership" id="membership">
+
+    <div class="membership-header">
+
+        <span class="section-number">04 / ACCESS</span>
+
+        <h2>
+            UNLOCK YOUR
+            <span>ENGINE.</span>
+        </h2>
+
+        <p>
+            Choose your access level and enter
+            the Kinetic training system.
+        </p>
+
+    </div>
+
+
+    <div class="plans">
+
+        <!-- FREE PLAN -->
+
+        <div class="plan-card">
+
+            <div class="plan-top">
+                <span>01 / BASIC</span>
+                <span>FREE</span>
+            </div>
+
+            <h3>STARTER</h3>
+
+            <p class="plan-description">
+                Explore the system and discover
+                the Kinetic Engine experience.
+            </p>
+
+            <div class="plan-features">
+
+                <p>✓ Explore the website</p>
+                <p>✓ Muscle System</p>
+                <p>✓ Basic progress tracking</p>
+                <p class="locked">× Premium videos</p>
+
+            </div>
+
+            <button class="plan-btn free-btn">
+                EXPLORE
+            </button>
+
+        </div>
+
+
+        <!-- PRO PLAN -->
+
+        <div class="plan-card featured">
+
+            <div class="plan-badge">
+                RECOMMENDED
+            </div>
+
+            <div class="plan-top">
+                <span>02 / PRO</span>
+                <span>PREMIUM</span>
+            </div>
+
+            <h3>ENGINE PRO</h3>
+
+            <p class="plan-description">
+                Full access to the training system,
+                premium videos and workout cards.
+            </p>
+
+            <div class="plan-features">
+
+                <p>✓ All training videos</p>
+                <p>✓ Full progress system</p>
+                <p>✓ Workout cards</p>
+                <p>✓ Premium content</p>
+
+            </div>
+
+            <button class="plan-btn pro-btn">
+                JOIN PRO
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================================
+     CONTACT COACH
+========================================= -->
+
+<section class="contact-coach" id="contact">
+
+    <div class="contact-header">
+
+        <span class="section-number">06 / CONNECTION</span>
+
+        <h2>
+            CONTACT
+            <span>THE COACH.</span>
+        </h2>
+
+        <p>
+            Connect directly with Abd Elrahman.
+        </p>
+
+    </div>
+
+
+    <div class="social-icons">
+
+        <!-- WHATSAPP -->
+
+        <a
+            href="https://wa.me/201212696577?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%8A%D8%A7%20%D9%83%D8%A7%D8%A8%D8%AA%D9%86%D8%8C%20%D9%85%D9%85%D9%83%D9%86%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%D8%9F"
+            class="social-icon-link whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+        >
+
+            <svg viewBox="0 0 24 24">
+                <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .2 5.3.2 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7a11.8 11.8 0 0 0 5.8 1.5h.1c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.3-6.2-3.6-8.4ZM12.1 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6Zm5.4-7.3c-.3-.2-1.7-.8-2-.9-.3-.1-.5-.2-.7.2-.2.3-.7.9-.8 1.1-.2.2-.3.2-.6.1-1.5-.8-2.5-1.4-3.5-3.1-.3-.5.3-.5.8-1.7.1-.3.1-.5 0-.7-.1-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.1 3.1 1.3 3.3c.2.2 2.1 3.3 5.2 4.6 1.9.8 2.6.9 3.5.8.6-.1 1.7-.7 1.9-1.3.2-.6.2-1.2.1-1.3-.1-.2-.3-.3-.6-.4Z"/>
+            </svg>
+
+        </a>
+
+
+        <!-- INSTAGRAM -->
+
+        <a
+            href="https://www.instagram.com/abdelrahman.hamdi111"
+            class="social-icon-link instagram"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+        >
+
+            <svg viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4.2"></circle>
+                <circle cx="17.5" cy="6.5" r="1"></circle>
+            </svg>
+
+        </a>
+
+
+        <!-- TIKTOK -->
+
+        <a
+            href="https://www.tiktok.com/@abdo.hamdi.1"
+            class="social-icon-link tiktok"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+        >
+
+            <svg viewBox="0 0 24 24">
+                <path d="M15.5 2c.2 2.2 1.4 3.8 3.5 4.6v3.2c-1.3-.1-2.6-.5-3.7-1.2v6.5c0 4.2-2.8 6.9-6.5 6.9-3.4 0-5.8-2.4-5.8-5.6 0-3.6 2.8-6.1 6.6-6.1.4 0 .8 0 1.2.1v3.3c-.4-.1-.8-.2-1.2-.2-1.6 0-2.8 1-2.8 2.5 0 1.3.9 2.4 2.2 2.4 1.5 0 2.7-1.1 2.7-3.4V2h3.8Z"/>
+            </svg>
+
+        </a>
+
+
+        <!-- TELEGRAM -->
+
+        <a
+            href="#"
+            class="social-icon-link telegram"
+            aria-label="Telegram"
+        >
+
+            <svg viewBox="0 0 24 24">
+                <path d="M21.8 3.2 18.5 21c-.3 1.3-1 1.6-2 .9l-5.5-4.1-2.7 2.6c-.3.3-.5.5-1 .5l.4-5.6L17.9 6c.4-.4-.1-.6-.6-.2L5.8 12.9.4 11.2c-1.2-.4-1.2-1.2.3-1.7L21 3.5c.7-.3 1.3-.1.8-.3Z"/>
+            </svg>
+
+        </a>
+
+    </div>
+
+</section>
+<!-- =========================================
+     LOGIN MODAL
+========================================= -->
+
+<div class="login-modal" id="loginModal">
+
+    <div class="login-box">
+
+        <button class="close-login" id="closeLogin">
+            ×
+        </button>
+
+        <span class="section-number">
+            05 / MEMBER ACCESS
+        </span>
+
+        <h2>
+            ENTER THE
+            <span>ENGINE.</span>
+        </h2>
+
+        <p>
+            Login or create your account
+            to access Kinetic Engine.
+        </p>
+
+        <form id="loginForm">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="EMAIL ADDRESS"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="PASSWORD"
+                required
+            >
+
+            <button type="submit" class="login-submit">
+                CONTINUE
+            </button>
+
+        </form>
+
+        <div class="login-divider">
+            <span>NEW MEMBER?</span>
+        </div>
+
+        <button class="create-account" id="createAccount">
+            CREATE ACCOUNT
+        </button>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
